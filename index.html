@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ojas Sonawane | Developer Portfolio</title>
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/yourgithubid" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0d1117;
+      --accent: #ffa500;
+      --text: #ffffff;
+      --subtext: #9ca3af;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    header {
+      text-align: center;
+      padding: 4rem 1rem 2rem;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--accent);
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff9900; }
+      to { text-shadow: 0 0 20px #ffa500, 0 0 30px #ffcc66; }
+    }
+    header p {
+      color: var(--subtext);
+      max-width: 600px;
+      margin: 1rem auto;
+    }
+    nav {
+      text-align: center;
+      margin: 1rem 0;
+    }
+    nav a {
+      color: var(--accent);
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      text-shadow: 0 0 10px var(--accent);
+    }
+    section {
+      max-width: 900px;
+      margin: 4rem auto;
+      padding: 0 1rem;
+    }
+    h2 {
+      border-left: 4px solid var(--accent);
+      padding-left: 10px;
+      margin-bottom: 1.2rem;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #161b22;
+      border-radius: 10px;
+      padding: 1.2rem;
+      transition: 0.3s;
+      border: 1px solid #222;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      border: 1px solid var(--accent);
+      box-shadow: 0 0 15px rgba(255,165,0,0.2);
+    }
+    .card a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--subtext);
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>👋 Hey, I'm Ojas Sonawane</h1>
+    <p>Backend & Full-Stack Developer | Java • Spring Boot • Cloud • AI-driven Applications</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#stack">Tech Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      🎓 B.Tech in IT (Minor in AIML) <br>
+      💡 Passionate about building secure APIs, AI integrations, and scalable web systems. <br>
+      🌱 Exploring DevOps, AWS, Docker, and LLM-based applications.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>HealthGuard AI</h3>
+        <p>AI healthcare assistant using Gemini API, Firebase, and React.</p>
+        <a href="https://github.com/OjasSonawane/Healthguard-AI" target="_blank">View on GitHub ↗</a>
+      </div>
+      <div class="card">
+        <h3>Payments API</h3>
+        <p>Secure payment service built with Spring Boot, JWT, AWS RDS, and SonarQube.</p>
+        <a href="https://github.com/OjasSonawane/Domestic-Payments" target="_blank">View on GitHub ↗</a>
+      </div>
+      <div class="card">
+        <h3>CloudShare</h3>
+        <p>Realtime file-sharing with Firebase Storage and Auth integration.</p>
+        <a href="https://github.com/OjasSonawane/CloudShare" target="_blank">View on GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack">
+    <h2>Tech Stack</h2>
+    <p>
+      🖥️ Java • Spring Boot • MySQL • MongoDB • Hibernate <br>
+      ☁️ AWS • Firebase • Docker • JWT <br>
+      🌐 React • HTML • CSS • JavaScript
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      📧 <a href="mailto:ojassonawane13@gmail.com">ojassonawane13@gmail.com</a> <br>
+      🔗 <a href="https://linkedin.com/in/ojas-sonawane" target="_blank">LinkedIn</a> |
+      💻 <a href="https://github.com/OjasSonawane" target="_blank">GitHub</a>
+    </p>
+  </section>
+
+  <footer>
+    © 2025 Ojas Sonawane — Made with ❤️ using HTML & GitHub Pages
+  </footer>
+</body>
+</html>
